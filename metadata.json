@@ -1,0 +1,6 @@
+{
+  "name": "PropertyPilot",
+  "description": "Enterprise-grade Multi-Tenant Real Estate CRM platform with robust tenant isolation, property listing pipelines, leads tracking, site visit schedulers, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
